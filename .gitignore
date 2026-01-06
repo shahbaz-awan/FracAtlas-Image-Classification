@@ -1,0 +1,52 @@
+# Dataset folders (too large for GitHub)
+FracAtlas/
+temp_data/
+22F-3151_CV_Lab14/
+
+# Archive files
+*.zip
+
+# Log files
+*.log
+training_log.txt
+training_output.log
+training_output.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Intermediate notebook versions (keeping only v5)
+CV_LABTASK_14.ipynb
+CV_LABTASK_14_fixed.ipynb
+CV_LABTASK_14_fixed_v2.ipynb
+CV_LABTASK_14_fixed_v3.ipynb
+CV_LABTASK_14_fixed_v4.ipynb
+
+# Model files (if large)
+*.h5
+*.pkl
+*.pth
+*.pt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
