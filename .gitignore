@@ -1,7 +1,19 @@
-# Dataset folders (too large for GitHub)
+# Dataset (download separately - see README)
 FracAtlas/
-temp_data/
+
+# Local-only scratch: archived dead experiments, old coursework packaging
+archive/
 22F-3151_CV_Lab14/
+22F-3151_CV_Lab14.zip
+temp_data/
+
+# Model checkpoints (large binaries - do not commit)
+checkpoints/
+*.h5
+*.keras
+*.pkl
+*.pth
+*.pt
 
 # Archive files
 *.zip
@@ -12,7 +24,7 @@ training_log.txt
 training_output.log
 training_output.txt
 
-# Python cache
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -26,19 +38,6 @@ build/
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
-
-# Intermediate notebook versions (keeping only v5)
-CV_LABTASK_14.ipynb
-CV_LABTASK_14_fixed.ipynb
-CV_LABTASK_14_fixed_v2.ipynb
-CV_LABTASK_14_fixed_v3.ipynb
-CV_LABTASK_14_fixed_v4.ipynb
-
-# Model files (if large)
-*.h5
-*.pkl
-*.pth
-*.pt
 
 # IDE
 .vscode/
